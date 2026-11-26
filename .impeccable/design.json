@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "Poste Padrão Rangel",
+  "direction": "Placa de Homologação",
+  "seedReference": "seed:7740edb5d616d65e",
+  "sourceFiles": [
+    "assets/css/site.css",
+    "assets/js/site.js",
+    "index.html"
+  ],
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px"
+  },
+  "motion": {
+    "easeOutExpo": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "fast": "160ms",
+    "medium": "280ms",
+    "reducedMotion": "prefers-reduced-motion: reduce disables smooth scroll and transitions"
+  },
+  "browserSurfaces": {
+    "selection": { "background": "#f0d035", "color": "#07222d" },
+    "focusVisible": { "darkGround": "2px solid #f0d035", "lightGround": "2px solid #04445c", "offset": "3px" },
+    "scrollbarColor": "#04445c #e4eaec",
+    "tabularNums": true
+  },
+  "provenance": {
+    "assets/images/hero-img-desk.jpg": "Optimized client photography (Poste Padrão Rangel desktop hero — Ford Cargo munck truck)",
+    "assets/images/hero-img-mob.jpg": "Optimized client photography (Poste Padrão Rangel mobile hero — petrol-tinted Ford Cargo munck truck)",
+    "assets/images/11.jpg": "Optimized client photography (Poste Padrão Rangel technician installing homologated meter box)",
+    "assets/images/22.jpg": "Optimized client photography (Poste Padrão Rangel installed concrete poles row)",
+    "assets/images/33.jpg": "Optimized client photography (Poste Padrão Rangel multi-box concrete pole)",
+    "assets/images/entrega.jpg": "Optimized client photography (Poste Padrão Rangel crew hoisting and installing concrete pole with own caminhão munck)",
+    "assets/images/produto-1.jpg": "Optimized client photography (Poste padrão 1 caixa)",
+    "assets/images/produto-2.jpg": "Optimized client photography (Poste padrão multi com TC)",
+    "assets/images/produto-3.jpg": "Optimized client photography (Poste padrão 3 caixas)",
+    "assets/images/fivecon-ro4x0xph8wrludopokuga40wfe0flaviahe58g86zs.png": "Pre-existing client brand logo"
+  }
+}
