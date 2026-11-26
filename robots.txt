@@ -1,0 +1,22 @@
+# Poste Padrão Rangel — robots.txt
+# Allow search engines and AI search citability crawlers
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://postepadraorangel.com.br/sitemap.xml

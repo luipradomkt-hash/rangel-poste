@@ -1,0 +1,102 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/produtos-poste-padrao",
+      "destination": "/produtos/",
+      "permanent": true
+    },
+    {
+      "source": "/produtos-poste-padrao/",
+      "destination": "/produtos/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nos-poste-padrao",
+      "destination": "/sobre-nos/",
+      "permanent": true
+    },
+    {
+      "source": "/sobre-nos-poste-padrao/",
+      "destination": "/sobre-nos/",
+      "permanent": true
+    },
+    {
+      "source": "/contato-poste-padrao",
+      "destination": "/contato/",
+      "permanent": true
+    },
+    {
+      "source": "/contato-poste-padrao/",
+      "destination": "/contato/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-poste-padrao-rangel",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-poste-padrao-rangel/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-construcao",
+      "destination": "/blog/poste-padrao-construcao/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-construcao/",
+      "destination": "/blog/poste-padrao-construcao/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-projeto",
+      "destination": "/blog/poste-padrao-projeto/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-projeto/",
+      "destination": "/blog/poste-padrao-projeto/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-no-lugar",
+      "destination": "/blog/poste-padrao-no-lugar/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/poste-padrao-no-lugar/",
+      "destination": "/blog/poste-padrao-no-lugar/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/valor-poste-padrao",
+      "destination": "/blog/valor-poste-padrao/",
+      "permanent": true
+    },
+    {
+      "source": "/2026/08/18/valor-poste-padrao/",
+      "destination": "/blog/valor-poste-padrao/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
