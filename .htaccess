@@ -1,0 +1,51 @@
+# Poste Padrão Rangel — Apache / HostGator (.htaccess)
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Custom 404 page
+ErrorDocument 404 /404.html
+
+# Permanent 301 redirects from legacy WordPress slugs to clean URLs
+Redirect 301 /produtos-poste-padrao/ /produtos/
+Redirect 301 /produtos-poste-padrao /produtos/
+Redirect 301 /sobre-nos-poste-padrao/ /sobre-nos/
+Redirect 301 /sobre-nos-poste-padrao /sobre-nos/
+Redirect 301 /contato-poste-padrao/ /contato/
+Redirect 301 /contato-poste-padrao /contato/
+Redirect 301 /blog-poste-padrao-rangel/ /blog/
+Redirect 301 /blog-poste-padrao-rangel /blog/
+Redirect 301 /2026/08/18/poste-padrao-construcao/ /blog/poste-padrao-construcao/
+Redirect 301 /2026/08/18/poste-padrao-construcao /blog/poste-padrao-construcao/
+Redirect 301 /2026/08/18/poste-padrao-projeto/ /blog/poste-padrao-projeto/
+Redirect 301 /2026/08/18/poste-padrao-projeto /blog/poste-padrao-projeto/
+Redirect 301 /2026/08/18/poste-padrao-no-lugar/ /blog/poste-padrao-no-lugar/
+Redirect 301 /2026/08/18/poste-padrao-no-lugar /blog/poste-padrao-no-lugar/
+Redirect 301 /2026/08/18/valor-poste-padrao/ /blog/valor-poste-padrao/
+Redirect 301 /2026/08/18/valor-poste-padrao /blog/valor-poste-padrao/
+
+# Security headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Compression (Gzip)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+# Browser caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 1 hour"
+</IfModule>
