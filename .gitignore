@@ -1,6 +1,4 @@
 # Backup & working folders (not for production deploy)
-_original-zips/
-images-to-edit/
 images-optimized/
 
 # Local Impeccable runtime artifacts
